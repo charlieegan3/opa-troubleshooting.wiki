@@ -2,8 +2,30 @@ Before continuing, this article will only help if you're using the `with` keywor
 
 ```rego
 example_test {
-    example with input as ...
+	example with input as ...
 }
 ```
 
-What 
+## Validate Input Data Format
+
+For example, if your policy looks like this:
+
+```rego
+example {
+	input.name != ""
+	input.age > 18
+}
+```
+
+Make sure that the test supplies an object for the input like this:
+
+```rego
+test_example {
+	result := example with input as {
+		"name": "Alice",
+		"age": 40,
+	}
+}
+```
+
+## Get Help
