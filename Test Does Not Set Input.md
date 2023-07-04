@@ -21,4 +21,4 @@ test_example {
 }
 ```
 
-## Get Help
+Without setting the input like this, the keys in input will be `undefined`. This will cause OPA to stop evaluating the rule.

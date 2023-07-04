@@ -29,4 +29,4 @@ test_example {
 }
 ```
 
-## Get Help
+If the `input` is not set to an object of the correct schema, some keys may be undefined. This can cause OPA to stop evaluating rules when you expected otherwise.
