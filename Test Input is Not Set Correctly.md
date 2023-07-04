@@ -25,6 +25,7 @@ test_example {
 		"name": "Alice",
 		"age": 40,
 	}
+	result == true
 }
 ```
 
