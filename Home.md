@@ -1,5 +1,7 @@
 
-[[Using the Rego Playground]]
+## Self Help Guides
+
+* [[Using the Rego Playground]]
 
 ## Notes for Common Problems (WIP)
 
@@ -9,13 +11,5 @@ In an effort to aid users with common questions sooner, there are some notes for
 
 ## Examples
 
-Below are some reusable examples.
+View the [[Examples]] index.
 
-### Arrays
-* [[Concat N Arrays]]
-
-### JSON Schema
-* [[Runtime Schema Validation]]
-
-### OPA CLI
-* [[Nested Data]]
