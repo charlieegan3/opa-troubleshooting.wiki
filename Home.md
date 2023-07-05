@@ -16,3 +16,6 @@ Below are some reusable examples.
 
 ### JSON Schema
 * [[Runtime Schema Validation]]
+
+### OPA CLI
+* [[Nested Data]]
