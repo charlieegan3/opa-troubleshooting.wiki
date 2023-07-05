@@ -1,3 +1,8 @@
+
+[[Using the Rego Playground]]
+
+
+
 ## Getting Help
 
 These notes explain how to go about creating good questions for different use cases:
